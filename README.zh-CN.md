@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/openelectronics-lockup-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/openelectronics-lockup.svg" />
-  <img alt="OpenElectronics" src="assets/openelectronics-lockup.svg" width="260" />
+  <img alt="OpenElectronics" src="assets/openelectronics-lockup.svg" width="312" />
 </picture>
 
 ### 电气工程工作台 · Electrical Engineering Studio

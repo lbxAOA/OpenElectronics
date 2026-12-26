@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="180" height="38" viewBox="0 0 180 38">
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="38" viewBox="0 0 216 38">
   <title>OpenElectronics</title>
-  <g transform="translate(5 5) scale(0.4375)"><path data-role="body" fill="#f0f0f0" d="M21 7H29.75V16.5H21A4.5 4.5 0 0 0 16.5 21V26H7V21A14 14 0 0 1 21 7ZM34.25 7H43A14 14 0 0 1 57 21V26H47.5V21A4.5 4.5 0 0 0 43 16.5H34.25ZM47.5 38H57V43A14 14 0 0 1 43 57H34.25V47.5H43A4.5 4.5 0 0 0 47.5 43ZM7 38H16.5V43A4.5 4.5 0 0 0 21 47.5H29.75V57H21A14 14 0 0 1 7 43Z"/>
+  <g transform="translate(12 5) scale(0.4375)"><path data-role="body" fill="#f0f0f0" d="M21 7H29.75V16.5H21A4.5 4.5 0 0 0 16.5 21V26H7V21A14 14 0 0 1 21 7ZM34.25 7H43A14 14 0 0 1 57 21V26H47.5V21A4.5 4.5 0 0 0 43 16.5H34.25ZM47.5 38H57V43A14 14 0 0 1 43 57H34.25V47.5H43A4.5 4.5 0 0 0 47.5 43ZM7 38H16.5V43A4.5 4.5 0 0 0 21 47.5H29.75V57H21A14 14 0 0 1 7 43Z"/>
 <path data-role="signal" fill="none" stroke="#87ea5c" stroke-width="5.8" stroke-linecap="butt" stroke-linejoin="round" d="M7 32H17.5A4.5 4.5 0 0 0 22 27.5A5 5 0 0 1 32 27.5V36.5A5 5 0 0 0 42 36.5A4.5 4.5 0 0 1 46.5 32H57"/></g>
-  <g transform="translate(43 5)" fill="#f0f0f0"><text x="0" y="21.11" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.57">OpenElectronics</text></g>
+  <g transform="translate(50 5)" fill="#f0f0f0"><text x="0" y="21.11" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.57">OpenElectronics</text></g>
 </svg>
